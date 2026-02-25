@@ -157,9 +157,9 @@ function ClonerAdReward(callback) {
 }
 
 
-window.addEventListener("load", function () {
-    ClonerLoadJS("https://ubg235.pages.dev/js/ubg235_game_v1.js");
-});
+//window.addEventListener("load", function () {
+//    ClonerLoadJS("https://ubg235.pages.dev/js/ubg235_game_v1.js");
+//});
 
 
 (function() {
